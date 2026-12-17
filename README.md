@@ -1,5 +1,5 @@
 # peakflow
-A simple nextflow pipeline for calling peaks and producing tracks from ChIP-seq data.
+A simple Nextflow pipeline for calling peaks and producing tracks from ChIP-seq data.
 
 ## Description
 Given a single ChIP and a single Input BAM files, `peakflow` estimates fragment size and calls peaks with MACS2 and produces coverage tracks for ChIP, Input, and ChIP/Input ratio with deepTools. Coverage tracks are binned according to a specified bin size and have reads extended to an estimated fragment size. BAM files are treated as single-end ones by default, but paired-end processing can be enabled.
@@ -98,6 +98,13 @@ The Apptainer/Singularity container is available at `oras://docker.io/gerlichlab
 
 ### Conda environment
 conda environment specification file is `conda.yml`. When running, nextflow creates a conda environment based on this specification
+
+## Citation
+peakflow was released with the following paper. If you use it, please cite:
+
+> Takacs Z\*, Mylarshchikov D\*, Kolesnikova S, Langer CCH, Goloborodko A, Gerlich DW (2026).
+> Nested TAD hierarchy defines cohesion zones on replicated chromosomes.
+> *The EMBO Journal* 45(19): 6883–6913. https://doi.org/10.1038/s44318-026-00902-0
 
 ## Development
 
