@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use peakflow, please cite the article below, in which it was released."
+title: "peakflow: a Nextflow pipeline for ChIP-seq peak calling and coverage tracks"
+type: software
+authors:
+  - family-names: Mylarshchikov
+    given-names: Dmitry
+    orcid: "https://orcid.org/0000-0002-3683-1725"
+license: MIT
+repository-code: "https://github.com/gerlichlab/peakflow"
+keywords:
+  - ChIP-seq
+  - peak calling
+  - Nextflow
+preferred-citation:
+  type: article
+  title: "Nested TAD hierarchy defines cohesion zones on replicated chromosomes"
+  authors:
+    - family-names: Takacs
+      given-names: Zsuzsanna
+      orcid: "https://orcid.org/0000-0003-4741-6487"
+    - family-names: Mylarshchikov
+      given-names: Dmitry
+      orcid: "https://orcid.org/0000-0002-3683-1725"
+    - family-names: Kolesnikova
+      given-names: Sofia
+    - family-names: Langer
+      given-names: Christoph C. H.
+      orcid: "https://orcid.org/0000-0001-8751-1564"
+    - family-names: Goloborodko
+      given-names: Anton
+      orcid: "https://orcid.org/0000-0002-2210-8616"
+    - family-names: Gerlich
+      given-names: Daniel W.
+      orcid: "https://orcid.org/0000-0003-1637-3365"
+  journal: "The EMBO Journal"
+  volume: 45
+  issue: 19
+  start: 6883
+  end: 6913
+  year: 2026
+  doi: 10.1038/s44318-026-00902-0
